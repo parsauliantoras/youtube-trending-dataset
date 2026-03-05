@@ -33,6 +33,12 @@ The data is shared in CSV format and is intended for research, analysis, and edu
 - **Region:** Indonesia (`ID`)
 - **Max videos per day:** 50
 
+## Download the Dataset
+
+The complete dataset (CSV files) is publicly available on Google Drive:
+
+📁 **[YouTube Trending Dataset — Indonesia](https://drive.google.com/drive/folders/1aajPB73PVboHoIsOeyT_fLvrFEOHu92Y?usp=sharing)**
+
 ## Data Pipeline
 
 The dataset is built using an automated data pipeline with the following architecture:
